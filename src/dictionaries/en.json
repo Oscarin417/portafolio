@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Fullstack Developer",
+    "cta": "View Projects",
+    "contactMe": "Contact Me"
+  },
+  "about": {
+    "title": "About Me",
+    "bio1": "I'm a fullstack developer with over 5 years of experience building modern web applications. I specialize in React, Next.js, and TypeScript, creating performant and accessible digital experiences. I'm passionate about clean architecture, developer experience, and crafting interfaces that users love.",
+    "bio2": "When I'm not coding, you'll find me exploring new technologies, contributing to open source projects, or writing about web development. I believe in continuous learning and sharing knowledge with the community. I'm always open to interesting projects and collaborations."
+  },
+  "skills": {
+    "title": "Skills & Technologies"
+  },
+  "experience": {
+    "title": "Work Experience",
+    "present": "Present"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "viewAll": "View All Projects",
+    "viewProject": "View Project",
+    "liveDemo": "Live Demo",
+    "github": "GitHub"
+  },
+  "certifications": {
+    "title": "Certifications",
+    "viewCredential": "View Credential"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind? Let's talk.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "success": "Message sent successfully!",
+    "error": "Something went wrong."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js & Tailwind CSS"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "stats": {
+    "experience": "Years Experience",
+    "projects": "Projects Completed",
+    "clients": "Happy Clients",
+    "certifications": "Certifications"
+  }
+}

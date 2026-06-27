@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre Mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "certifications": "Certificaciones",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "role": "Desarrollador Fullstack",
+    "cta": "Ver Proyectos",
+    "contactMe": "Contáctame"
+  },
+  "about": {
+    "title": "Sobre Mí",
+    "bio1": "Soy un desarrollador fullstack con más de 5 años de experiencia construyendo aplicaciones web modernas. Me especializo en React, Next.js y TypeScript, creando experiencias digitales performantes y accesibles. Me apasiona la arquitectura limpia, la experiencia del desarrollador y crear interfaces que los usuarios amen.",
+    "bio2": "Cuando no estoy programando, me encuentras explorando nuevas tecnologías, contribuyendo a proyectos open source o escribiendo sobre desarrollo web. Creo en el aprendizaje continuo y en compartir conocimiento con la comunidad. Siempre estoy abierto a proyectos interesantes y colaboraciones."
+  },
+  "skills": {
+    "title": "Habilidades y Tecnologías"
+  },
+  "experience": {
+    "title": "Experiencia Laboral",
+    "present": "Presente"
+  },
+  "projects": {
+    "title": "Proyectos Destacados",
+    "viewAll": "Ver Todos los Proyectos",
+    "viewProject": "Ver Proyecto",
+    "liveDemo": "Demo en Vivo",
+    "github": "GitHub"
+  },
+  "certifications": {
+    "title": "Certificaciones",
+    "viewCredential": "Ver Credencial"
+  },
+  "contact": {
+    "title": "Ponte en Contacto",
+    "subtitle": "¿Tienes un proyecto en mente? Hablemos.",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "success": "¡Mensaje enviado exitosamente!",
+    "error": "Algo salió mal."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "builtWith": "Construido con Next.js y Tailwind CSS"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro"
+  },
+  "stats": {
+    "experience": "Años de Experiencia",
+    "projects": "Proyectos Completados",
+    "clients": "Clientes Satisfechos",
+    "certifications": "Certificaciones"
+  }
+}
